@@ -1,0 +1,18 @@
+{
+  "name": "qa-automation-project",
+  "version": "1.0.0",
+  "description": "Automated test suite with Playwright (JavaScript)",
+  "scripts": {
+    "test:ui": "npx playwright test",
+    "test:api": "npx playwright test tests/api.spec.js",
+    "test:login": "npx playwright test tests/login.spec.js",
+    "report": "npx playwright show-report",
+    "start-mock-api": "npx json-server --watch db.json --port 3001"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

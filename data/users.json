@@ -1,0 +1,31 @@
+{
+  "valid_users": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "description": "Standard user - can purchase normally"
+    },
+    {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "description": "Performance glitch user - slow responses"
+    }
+  ],
+  "invalid_users": [
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "Sorry, this user has been locked out"
+    },
+    {
+      "username": "wrong_user",
+      "password": "wrong_pass",
+      "expected_error": "Username and password do not match"
+    }
+  ],
+  "checkout_info": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "postal_code": "12345"
+  }
+}
